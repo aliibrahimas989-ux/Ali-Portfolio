@@ -1,385 +1,916 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ali Ibrahim | علي ابراهيم — Computer Science Student & Aspiring Software Engineer</title>
-<meta name="description" content="Portfolio of Ali Ibrahim (علي ابراهيم), Computer Science student at Nile University learning Python, web and game development. | بورتفوليو علي ابراهيم، طالب علوم حاسب.">
-<meta name="author" content="Ali Ibrahim">
-<meta name="theme-color" content="#eaf6ff">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ali Ibrahim — Software Engineer in the Making">
-<meta property="og:description" content="Computer Science student building with Python, the web and Unity.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💠</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;700&family=Cairo:wght@400;600;800&display=swap">
-<style>
-:root{
-  --snow:#f4fbff; --ice:#cfeeff; --sky:#7cc9ff; --cyan:#0aa4c8; --deep:#06364d; --ink:#0b2433;
-  --glass:rgba(255,255,255,.42); --edge:rgba(255,255,255,.75);
-  --f:'Sora','Cairo',system-ui,sans-serif;
-}
-:root[lang=ar]{--f:'Cairo','Sora',system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{font-family:var(--f);color:var(--ink);background:linear-gradient(160deg,#fff 0%,var(--ice) 55%,#9fdcf5 100%) fixed;line-height:1.75;overflow-x:hidden}
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-main,.bar,.foot{position:relative;z-index:2}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);
-  border:1px solid var(--edge);box-shadow:0 20px 50px -20px rgba(6,54,77,.35),inset 0 1px 0 rgba(255,255,255,.9)}
+    <title>Eng. Ali Ibrahim | Portfolio</title>
 
-.bar{position:fixed;top:0;inset-inline:0;display:flex;align-items:center;gap:1.2rem;padding:.8rem clamp(1rem,4vw,3rem);
-  background:rgba(244,251,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--edge);z-index:20}
-.logo{font-weight:800;font-size:1.2rem;letter-spacing:.05em;color:var(--cyan)}
-.bar nav{display:flex;gap:1.4rem;margin-inline:auto;font-size:.95rem}
-.bar nav a{position:relative;padding:.2rem 0}
-.bar nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--cyan);transform:scaleX(0);transition:transform .35s}
-.bar nav a:hover::after{transform:scaleX(1)}
-.pill{border-radius:99px;padding:.35rem 1rem;font:600 .85rem var(--f);color:var(--deep);cursor:pointer}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-.hero{min-height:100svh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:2rem;padding:7rem clamp(1rem,6vw,6rem) 3rem}
-.kicker{color:var(--cyan);font-weight:600;margin-bottom:.5rem}
-.name{font-size:clamp(2.8rem,8vw,6.5rem);line-height:1.05;font-weight:800;color:var(--deep);text-shadow:0 2px 0 #fff,0 18px 40px rgba(10,164,200,.35)}
-.name .w{display:inline-block;margin-inline-end:.25em}
-.lead{max-width:34rem;margin:1.2rem 0 2rem;font-size:1.1rem;color:#24556e}
-.cta{display:flex;flex-wrap:wrap;gap:1rem}
-.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:14px;font:600 1rem var(--f);color:var(--deep);cursor:pointer;transition:transform .25s,box-shadow .25s}
-.btn:hover{transform:translateY(-3px)}
-.btn.solid{background:linear-gradient(135deg,var(--sky),var(--cyan));color:#fff;border:0;box-shadow:0 14px 30px -10px rgba(10,164,200,.7)}
-.btn.glass{border-radius:14px}
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-.portrait{justify-self:center;width:min(100%,340px);aspect-ratio:4/5;border-radius:28px;overflow:hidden;position:relative}
-.portrait img{width:100%;height:100%;object-fit:cover;display:block}
-.initials{display:none;place-items:center;height:100%;font-size:6rem;font-weight:800;color:var(--cyan)}
-.nophoto .initials{display:grid}
+    <style>
 
-.sec{padding:5rem clamp(1rem,6vw,6rem);max-width:1200px;margin-inline:auto}
-.sec h2{font-size:clamp(1.8rem,4vw,3rem);color:var(--deep);margin-bottom:1.6rem;font-weight:800}
-.panel{padding:2rem;border-radius:26px;max-width:46rem}
-.card h3{color:var(--cyan);margin-bottom:.4rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
-.card{padding:1.6rem;border-radius:22px}
-[data-tilt]{transform-style:preserve-3d;transition:transform .15s ease-out;will-change:transform}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
-.chips{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
-.chips li{padding:.35rem 1rem;border-radius:99px;background:rgba(255,255,255,.65);border:1px solid var(--edge);font-size:.9rem}
-.chips.big li{font-size:1.1rem;padding:.6rem 1.4rem;box-shadow:0 10px 24px -14px var(--cyan)}
+        :root {
+            --blue: #1677ff;
+            --dark-blue: #064c9e;
+            --ice: #eaf5ff;
+            --white: #ffffff;
+            --text: #172b4d;
+            --gray: #718096;
+        }
 
-.timeline{list-style:none;display:grid;gap:1.2rem;max-width:46rem;border-inline-start:2px solid var(--sky);padding-inline-start:1.5rem}
-.timeline li{display:flex;gap:1.4rem;padding:1.3rem 1.6rem;border-radius:20px;position:relative}
-.timeline li::before{content:"";position:absolute;inset-inline-start:calc(-1.5rem - 7px);top:1.8rem;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(10,164,200,.25)}
-.timeline time{font-weight:800;color:var(--cyan);min-width:4.5rem}
-.timeline h3{color:var(--deep)}
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5faff;
+            color: var(--text);
+            overflow-x: hidden;
+        }
 
-.empty{border-style:dashed}
-.contact{display:grid;gap:1rem;justify-items:start}
-.foot{text-align:center;padding:2rem;color:#3d6a82;font-size:.85rem}
+        /* Background */
 
-.warp{position:fixed;inset:0;z-index:30;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff 0%,var(--sky) 45%,var(--deep) 100%)}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
-.rv.in{opacity:1;transform:none}
+        body::before {
+            content: "";
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: #b9ddff;
+            filter: blur(130px);
+            border-radius: 50%;
+            top: -200px;
+            right: -100px;
+            z-index: -1;
+            opacity: .6;
+        }
 
-@media(max-width:820px){
-  .bar nav{display:none}.bar{justify-content:space-between}
-  .hero{grid-template-columns:1fr;text-align:start;padding-top:6rem}
-  .portrait{order:-1;width:200px}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}[data-tilt]{transition:none}
-}
-</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ali Ibrahim","alternateName":"علي ابراهيم","email":"mailto:ali.ibrahim.as989@gmail.com","jobTitle":"Computer Science Student","affiliation":{"@type":"CollegeOrUniversity","name":"Nile University"},"knowsLanguage":["ar","en","de"],"knowsAbout":["Python","Web development","Game development","Unity"]}
-</script>
+        body::after {
+            content: "";
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: #d4eaff;
+            filter: blur(130px);
+            border-radius: 50%;
+            bottom: -150px;
+            left: -100px;
+            z-index: -1;
+        }
+
+        /* Navigation */
+
+        nav {
+            width: 90%;
+            max-width: 1250px;
+            margin: 20px auto;
+            padding: 17px 25px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background: rgba(255,255,255,.75);
+            backdrop-filter: blur(20px);
+
+            border: 1px solid rgba(255,255,255,.9);
+            border-radius: 20px;
+
+            box-shadow: 0 10px 40px rgba(30,100,180,.08);
+
+            position: sticky;
+            top: 15px;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--blue);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: var(--blue);
+        }
+
+        .lang-btn {
+            background: var(--blue);
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        /* Hero */
+
+        .hero {
+            max-width: 1200px;
+            width: 90%;
+            min-height: 85vh;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+            animation: slideIn 1s ease;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 10px 17px;
+            border-radius: 30px;
+            background: #e2f0ff;
+            color: var(--blue);
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 6vw, 68px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero h1 span {
+            color: var(--blue);
+        }
+
+        .hero p {
+            max-width: 550px;
+            color: var(--gray);
+            line-height: 1.9;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 13px;
+            font-weight: 700;
+            transition: .3s;
+        }
+
+        .primary {
+            background: var(--blue);
+            color: white;
+            box-shadow: 0 10px 25px rgba(22,119,255,.25);
+        }
+
+        .secondary {
+            background: white;
+            color: var(--blue);
+            border: 1px solid #dceaff;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Profile Card */
+
+        .hero-card {
+            width: 360px;
+            min-height: 400px;
+
+            background: rgba(255,255,255,.65);
+            backdrop-filter: blur(20px);
+
+            border: 1px solid white;
+            border-radius: 35px;
+
+            box-shadow: 0 25px 70px rgba(25,100,180,.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            position: relative;
+            animation: float 5s infinite ease-in-out;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+
+            background: linear-gradient(135deg,#1677ff,#8bcaff);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            font-size: 45px;
+            font-weight: 800;
+
+            box-shadow: 0 15px 35px rgba(22,119,255,.3);
+            border: 7px solid white;
+
+            margin-bottom: 25px;
+        }
+
+        .hero-card h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .hero-card p {
+            color: var(--gray);
+        }
+
+        .floating-icon {
+            position: absolute;
+            background: white;
+            padding: 15px;
+            border-radius: 17px;
+            box-shadow: 0 10px 30px rgba(0,0,0,.08);
+            font-size: 25px;
+        }
+
+        .icon-one {
+            top: 40px;
+            right: -20px;
+        }
+
+        .icon-two {
+            bottom: 50px;
+            left: -20px;
+        }
+
+        /* Sections */
+
+        section {
+            padding: 100px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-title h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .section-title h2 span {
+            color: var(--blue);
+        }
+
+        .section-title p {
+            color: var(--gray);
+        }
+
+        /* About */
+
+        .about-container {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 30px;
+        }
+
+        .glass-card {
+            background: rgba(255,255,255,.8);
+            border: 1px solid white;
+            border-radius: 25px;
+            padding: 35px;
+
+            box-shadow: 0 15px 45px rgba(30,100,180,.07);
+            transition: .4s;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(30,100,180,.13);
+        }
+
+        .glass-card h3 {
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+
+        .glass-card p {
+            color: var(--gray);
+            line-height: 1.9;
+        }
+
+        /* Skills */
+
+        .skills-container {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 25px;
+        }
+
+        .skill-card {
+            text-align: center;
+        }
+
+        .skill-icon {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .skill-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            color: var(--gray);
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .tag {
+            display: inline-block;
+            margin-top: 20px;
+            background: #e6f2ff;
+            color: var(--blue);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* Goals */
+
+        .goals {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 25px;
+        }
+
+        /* Contact */
+
+        .contact-box {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: var(--gray);
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--gray);
+            border-top: 1px solid #e5effa;
+            font-size: 14px;
+        }
+
+        /* Animations */
+
+        @keyframes float {
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Arabic */
+
+        body.arabic {
+            font-family: 'Cairo', sans-serif;
+            direction: rtl;
+        }
+
+        body.arabic .hero-text {
+            text-align: right;
+        }
+
+        body.arabic .hero p {
+            margin-right: 0;
+        }
+
+        /* Responsive */
+
+        @media(max-width:850px) {
+
+            nav ul {
+                display: none;
+            }
+
+            .hero {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                padding-top: 70px;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero p {
+                margin: auto auto 30px;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .hero-card {
+                width: 90%;
+                max-width: 360px;
+                margin: 20px auto 50px;
+            }
+
+            .about-container,
+            .skills-container,
+            .goals {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
-<div class="warp" aria-hidden="true"></div>
 
-<header class="bar">
-  <a class="logo" href="#home" data-go>AI</a>
-  <nav aria-label="Main">
-    <a href="#about" data-go data-i18n="nav_about"></a>
-    <a href="#skills" data-go data-i18n="nav_skills"></a>
-    <a href="#journey" data-go data-i18n="nav_journey"></a>
-    <a href="#projects" data-go data-i18n="nav_projects"></a>
-    <a href="#contact" data-go data-i18n="nav_contact"></a>
-  </nav>
-  <button id="lang" class="glass pill" type="button" aria-label="Switch language">EN</button>
-</header>
+    <!-- Navigation -->
 
-<main>
-<section id="home" class="hero">
-  <div class="hero-text">
-    <p class="kicker" data-i18n="hero_kicker"></p>
-    <h1 class="name" id="name" data-i18n="name"></h1>
-    <p class="lead" data-i18n="hero_lead"></p>
-    <div class="cta">
-      <a class="btn solid" href="#contact" data-go data-i18n="cta_contact"></a>
-      <a class="btn glass" href="assets/cv.pdf" download data-i18n="cta_cv"></a>
-    </div>
-  </div>
-  <figure class="portrait glass" data-tilt>
-    <img src="assets/photo.jpg" alt="Ali Ibrahim" width="480" height="600" onerror="this.parentNode.classList.add('nophoto');this.remove()">
-    <span class="initials" aria-hidden="true">AI</span>
-  </figure>
-</section>
+    <nav>
 
-<section id="about" class="sec">
-  <h2 data-i18n="about_h"></h2>
-  <div class="glass panel" data-tilt>
-    <p data-i18n="about_p"></p>
-    <ul class="chips">
-      <li data-i18n="lang_ar"></li><li data-i18n="lang_en"></li><li data-i18n="lang_de"></li>
-      <li data-i18n="hob_photo"></li><li data-i18n="hob_game"></li><li data-i18n="hob_chess"></li>
-    </ul>
-  </div>
-</section>
+        <div class="logo">ALI.</div>
 
-<section id="skills" class="sec">
-  <h2 data-i18n="skills_h"></h2>
-  <div class="grid">
-    <article class="glass card" data-tilt><h3>Python</h3><p data-i18n="sk_py"></p></article>
-    <article class="glass card" data-tilt><h3 data-i18n="sk_web_t"></h3><p data-i18n="sk_web"></p></article>
-    <article class="glass card" data-tilt><h3 data-i18n="sk_game_t"></h3><p data-i18n="sk_game"></p></article>
-  </div>
-</section>
+        <ul>
+            <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+            <li><a href="#about" data-en="About" data-ar="عني">About</a></li>
+            <li><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a></li>
+            <li><a href="#goals" data-en="Goals" data-ar="أهدافي">Goals</a></li>
+            <li><a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a></li>
+        </ul>
 
-<section id="journey" class="sec">
-  <h2 data-i18n="journey_h"></h2>
-  <ol class="timeline">
-    <li class="glass"><time>2026</time><div><h3 data-i18n="j1_t"></h3><p data-i18n="j1_p"></p></div></li>
-    <li class="glass"><time data-i18n="j2_time"></time><div><h3 data-i18n="j2_t"></h3><p data-i18n="j2_p"></p></div></li>
-  </ol>
-</section>
+        <button class="lang-btn" onclick="toggleLanguage()">العربية</button>
 
-<section id="projects" class="sec">
-  <h2 data-i18n="proj_h"></h2>
-  <div class="glass panel empty" data-tilt>
-    <p data-i18n="proj_p"></p>
-  </div>
-</section>
+    </nav>
 
-<section id="learning" class="sec">
-  <h2 data-i18n="learn_h"></h2>
-  <ul class="chips big">
-    <li>Python</li><li>Unity</li><li>HTML · CSS · JavaScript</li><li>Three.js · GSAP</li>
-  </ul>
-</section>
 
-<section id="contact" class="sec">
-  <h2 data-i18n="contact_h"></h2>
-  <div class="glass panel contact" data-tilt>
-    <p data-i18n="contact_p"></p>
-    <a class="btn solid" href="mailto:ali.ibrahim.as989@gmail.com">ali.ibrahim.as989@gmail.com</a>
-    <button class="btn glass" id="wa" type="button" data-copy="@its_Ali_9"><span>WhatsApp: @its_Ali_9</span></button>
-  </div>
-</section>
-</main>
+    <!-- Hero Section -->
 
-<footer class="foot">© <span id="yr"></span> Ali Ibrahim</footer>
+    <header class="hero" id="home">
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script>
-window.I18N = {
-  ar: {
-    name: 'علي ابراهيم',
-    nav_about: 'نبذة', nav_skills: 'المهارات', nav_journey: 'رحلتي', nav_projects: 'المشاريع', nav_contact: 'تواصل',
-    hero_kicker: 'طالب علوم الحاسب',
-    hero_lead: 'أتعلم لأصبح مهندس برمجيات محترفًا، وأبني بـ Python وتطوير الويب والألعاب.',
-    cta_contact: 'تواصل معي', cta_cv: 'تحميل السيرة الذاتية',
-    about_h: 'نبذة عني',
-    about_p: 'أنا علي ابراهيم، طالب في السنة الأولى بعلوم الحاسب في جامعة النيل (خريف 2026). أتعلم Python وUnity، ولدي معرفة جيدة بتطوير الويب والألعاب، وهدفي أن أصبح مهندس برمجيات محترفًا.',
-    lang_ar: 'العربية', lang_en: 'الإنجليزية', lang_de: 'الألمانية',
-    hob_photo: 'التصوير', hob_game: 'ألعاب الفيديو', hob_chess: 'الشطرنج',
-    skills_h: 'المهارات التقنية',
-    sk_py: 'أكتب بها وأتعلم المزيد كل يوم.',
-    sk_web_t: 'تطوير الويب', sk_web: 'HTML وCSS وJavaScript لبناء مواقع متجاوبة.',
-    sk_game_t: 'تطوير الألعاب', sk_game: 'أتعلم Unity لبناء الألعاب.',
-    journey_h: 'رحلتي',
-    j1_t: 'جامعة النيل', j1_p: 'بدأت دراسة علوم الحاسب في خريف 2026.',
-    j2_time: 'الآن', j2_t: 'التعلّم المستمر', j2_p: 'Python وUnity وتطوير الويب.',
-    proj_h: 'المشاريع',
-    proj_p: 'لا توجد مشاريع منشورة بعد. سأضيف هنا كل مشروع أكمله مع رابطه.',
-    learn_h: 'ما أتعلمه الآن',
-    contact_h: 'تواصل معي',
-    contact_p: 'اكتب لي على البريد أو على واتساب.',
-    copied: 'تم نسخ اسم المستخدم'
-  },
-  en: {
-    name: 'Ali Ibrahim',
-    nav_about: 'About', nav_skills: 'Skills', nav_journey: 'Journey', nav_projects: 'Projects', nav_contact: 'Contact',
-    hero_kicker: 'Computer Science student',
-    hero_lead: 'Learning to become a professional software engineer, building with Python, web and game development.',
-    cta_contact: 'Contact me', cta_cv: 'Download CV',
-    about_h: 'About me',
-    about_p: 'I am Ali Ibrahim, a first-year Computer Science student at Nile University (Fall 2026). I am learning Python and Unity, I know a lot about web and game development, and I aim to become a professional software engineer.',
-    lang_ar: 'Arabic', lang_en: 'English', lang_de: 'German',
-    hob_photo: 'Photography', hob_game: 'Video gaming', hob_chess: 'Chess',
-    skills_h: 'Technical skills',
-    sk_py: 'I write it and learn more every day.',
-    sk_web_t: 'Web development', sk_web: 'HTML, CSS and JavaScript for responsive websites.',
-    sk_game_t: 'Game development', sk_game: 'Learning Unity to build games.',
-    journey_h: 'My journey',
-    j1_t: 'Nile University', j1_p: 'Started studying Computer Science in Fall 2026.',
-    j2_time: 'Now', j2_t: 'Ongoing learning', j2_p: 'Python, Unity and web development.',
-    proj_h: 'Projects',
-    proj_p: 'No published projects yet. Each finished project will appear here with its link.',
-    learn_h: 'What I am learning',
-    contact_h: 'Get in touch',
-    contact_p: 'Write to me by email or on WhatsApp.',
-    copied: 'Username copied'
-  }
-};
+        <div class="hero-text">
 
-(() => {
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const root = document.documentElement;
-  const warp = $('.warp');
+            <span class="badge" data-en="WELCOME TO MY PORTFOLIO" data-ar="مرحباً بك في موقعي الشخصي">
+                WELCOME TO MY PORTFOLIO
+            </span>
 
-  /* ---------- Language ---------- */
-  let lang = 'ar';
-  try { lang = localStorage.getItem('lang') || (navigator.language.startsWith('ar') ? 'ar' : 'en'); } catch (e) {}
+            <h1>
+                <span data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</span>
+                <br>
+                <span>Ali Ibrahim</span>
+            </h1>
 
-  function splitName() {
-    const n = $('#name');
-    n.innerHTML = n.textContent.split(' ').map(w => `<span class="w">${w}</span>`).join('');
-  }
-  function setLang(l) {
-    lang = l;
-    root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr';
-    $$('[data-i18n]').forEach(el => { el.textContent = I18N[l][el.dataset.i18n]; });
-    $('#lang').textContent = l === 'ar' ? 'EN' : 'عربي';
-    splitName();
-    try { localStorage.setItem('lang', l); } catch (e) {}
-  }
-  $('#lang').addEventListener('click', () => setLang(lang === 'ar' ? 'en' : 'ar'));
-  setLang(lang);
-  $('#yr').textContent = new Date().getFullYear();
+            <p
+                data-en="Computer Science Student passionate about programming, technology, and building creative digital experiences. Always learning, always developing."
+                data-ar="طالب علوم حاسب، شغوف بالبرمجة والتكنولوجيا وبناء التجارب الرقمية الإبداعية. أؤمن بالتعلم المستمر وتطوير المهارات كل يوم.">
 
-  /* ---------- Copy WhatsApp username ---------- */
-  const wa = $('#wa');
-  wa.addEventListener('click', async () => {
-    const label = $('span', wa), old = label.textContent;
-    try { await navigator.clipboard.writeText(wa.dataset.copy); label.textContent = I18N[lang].copied; }
-    catch (e) { label.textContent = wa.dataset.copy; }
-    setTimeout(() => (label.textContent = old), 1800);
-  });
+                Computer Science Student passionate about programming,
+                technology, and building creative digital experiences.
+                Always learning, always developing.
 
-  /* ---------- Scroll reveal (light) ---------- */
-  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold: .15 });
-  $$('.sec h2, .panel, .card, .timeline li, .chips.big').forEach(el => { el.classList.add('rv'); io.observe(el); });
+            </p>
 
-  /* ---------- 3D tilt on glass ---------- */
-  if (!reduce && matchMedia('(pointer:fine)').matches) {
-    $$('[data-tilt]').forEach(el => {
-      el.addEventListener('pointermove', e => {
-        const r = el.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-        el.style.transform = `perspective(800px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg) translateZ(8px)`;
-      });
-      el.addEventListener('pointerleave', () => (el.style.transform = ''));
-    });
-  }
+            <div class="buttons">
 
-  /* ---------- Three.js world ---------- */
-  const state = { mx: 0, my: 0, sp: 0, dive: 0 };
-  let cam, group;
-  window.addEventListener('pointermove', e => {
-    state.mx = e.clientX / innerWidth - .5; state.my = e.clientY / innerHeight - .5;
-  });
-  addEventListener('scroll', () => {
-    state.sp = scrollY / Math.max(1, document.body.scrollHeight - innerHeight);
-  }, { passive: true });
+                <a href="#about" class="btn primary"
+                   data-en="Discover More →" data-ar="اكتشف المزيد ←">
+                    Discover More →
+                </a>
 
-  function initWorld() {
-    if (!window.THREE) return;
-    let renderer;
-    try { renderer = new THREE.WebGLRenderer({ canvas: $('#bg'), alpha: true, antialias: true }); } catch (e) { return; }
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    const scene = new THREE.Scene();
-    cam = new THREE.PerspectiveCamera(50, 1, .1, 100);
-    cam.position.z = 7;
+                <a href="#contact" class="btn secondary"
+                   data-en="Contact Me" data-ar="تواصل معي">
+                    Contact Me
+                </a>
 
-    scene.add(new THREE.AmbientLight(0xffffff, .8));
-    const l1 = new THREE.PointLight(0x7cc9ff, 2.2, 30); l1.position.set(4, 4, 5); scene.add(l1);
-    const l2 = new THREE.PointLight(0x0aa4c8, 1.6, 30); l2.position.set(-5, -3, 3); scene.add(l2);
+            </div>
 
-    group = new THREE.Group(); scene.add(group);
-    const core = new THREE.Mesh(
-      new THREE.IcosahedronGeometry(1.4, 1),
-      new THREE.MeshPhysicalMaterial({ color: 0xbfe8ff, metalness: .2, roughness: .08, clearcoat: 1, transparent: true, opacity: .62, flatShading: true })
-    );
-    const shell = new THREE.Mesh(
-      new THREE.IcosahedronGeometry(2.1, 1),
-      new THREE.MeshBasicMaterial({ color: 0x0aa4c8, wireframe: true, transparent: true, opacity: .25 })
-    );
-    const ringMat = new THREE.MeshPhysicalMaterial({ color: 0xffffff, metalness: .6, roughness: .15, transparent: true, opacity: .8 });
-    const r1 = new THREE.Mesh(new THREE.TorusGeometry(2.8, .035, 16, 120), ringMat);
-    const r2 = r1.clone(); r2.scale.setScalar(1.25); r2.rotation.x = 1.2;
-    group.add(core, shell, r1, r2);
+        </div>
 
-    const N = 700, pos = new Float32Array(N * 3);
-    for (let i = 0; i < N * 3; i++) pos[i] = (Math.random() - .5) * 28;
-    const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-    const dust = new THREE.Points(pg, new THREE.PointsMaterial({ color: 0x0aa4c8, size: .035, transparent: true, opacity: .7 }));
-    scene.add(dust);
 
-    const resize = () => {
-      renderer.setSize(innerWidth, innerHeight, false);
-      cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix();
-    };
-    resize(); addEventListener('resize', resize);
+        <div class="hero-card">
 
-    const clock = new THREE.Clock();
-    let cx = 0, cy = 0;
-    (function loop() {
-      const t = clock.getElapsedTime();
-      cx += (state.mx - cx) * .05; cy += (state.my - cy) * .05;
-      const wide = innerWidth > 820;
-      group.position.x = (wide ? Math.sin(state.sp * Math.PI * 2) * 2.2 : 0) * (document.dir === 'rtl' ? -1 : 1);
-      group.position.y = wide ? 0 : 1.6;
-      group.rotation.y = t * .25 + cx * 1.6 + state.sp * 6;
-      group.rotation.x = cy * 1.2 + state.sp * 2;
-      r1.rotation.x = t * .4; r2.rotation.y = t * .3;
-      shell.rotation.z = -t * .12;
-      dust.rotation.y = t * .02 + state.sp;
-      cam.position.z = 7 - state.dive * 5.5 - state.sp * 1.2;
-      renderer.render(scene, cam);
-      reduce ? null : requestAnimationFrame(loop);
-    })();
-  }
-  addEventListener('load', initWorld);
+            <div class="floating-icon icon-one">💻</div>
 
-  /* ---------- Hero entrance (one orchestrated moment) ---------- */
-  addEventListener('load', () => {
-    if (!window.gsap || reduce) return;
-    gsap.from('.name .w', { yPercent: 110, rotateX: -80, opacity: 0, duration: 1.1, stagger: .15, ease: 'expo.out', transformOrigin: '50% 100%' });
-    gsap.from('.kicker, .lead, .cta', { opacity: 0, y: 20, duration: .8, delay: .5, stagger: .12 });
-    gsap.from('.portrait', { opacity: 0, scale: .85, rotateY: 25, duration: 1.2, delay: .3, ease: 'power3.out' });
-  });
+            <div class="avatar">AI</div>
 
-  /* ---------- Dive transition between sections ---------- */
-  $$('[data-go]').forEach(a => a.addEventListener('click', e => {
-    const target = $(a.getAttribute('href'));
-    if (!target) return;
-    e.preventDefault();
-    if (!window.gsap || reduce) { target.scrollIntoView(); return; }
-    const tl = gsap.timeline();
-    tl.to(state, { dive: 1, duration: .55, ease: 'power3.in' })
-      .to(warp, { opacity: 1, duration: .35 }, '<.2')
-      .add(() => { root.style.scrollBehavior = 'auto'; target.scrollIntoView(); root.style.scrollBehavior = ''; })
-      .to(state, { dive: 0, duration: .8, ease: 'power3.out' })
-      .to(warp, { opacity: 0, duration: .6 }, '<');
-  }));
-})();
-</script>
+            <h2>Eng. Ali Ibrahim</h2>
+
+            <p data-en="Computer Science Student"
+               data-ar="طالب علوم الحاسب">
+                Computer Science Student
+            </p>
+
+            <div class="floating-icon icon-two">🚀</div>
+
+        </div>
+
+    </header>
+
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <div class="section-title">
+
+            <h2 data-en="About <span>Me</span>" data-ar="من <span>أنا؟</span>">
+                About <span>Me</span>
+            </h2>
+
+            <p data-en="A little introduction about myself"
+               data-ar="نبذة بسيطة عني وعن اهتماماتي">
+                A little introduction about myself
+            </p>
+
+        </div>
+
+
+        <div class="about-container">
+
+            <div class="glass-card">
+
+                <h3>👨‍💻 <span data-en="Who Am I?" data-ar="من أنا؟">Who Am I?</span></h3>
+
+                <p
+                data-en="I'm Ali Ibrahim, a Computer Science student interested in software development and modern technologies. I'm continuously improving my programming skills and exploring new fields in technology."
+                data-ar="أنا علي إبراهيم، طالب في علوم الحاسب، مهتم بتطوير البرمجيات والتقنيات الحديثة. أعمل باستمرار على تطوير مهاراتي البرمجية واستكشاف مجالات جديدة في التكنولوجيا.">
+
+                I'm Ali Ibrahim, a Computer Science student interested
+                in software development and modern technologies.
+
+                </p>
+
+            </div>
+
+
+            <div class="glass-card">
+
+                <h3>🎯 <span data-en="My Philosophy" data-ar="فلسفتي">My Philosophy</span></h3>
+
+                <p
+                data-en="I believe that consistency, curiosity, and practical experience are the keys to becoming a successful software engineer."
+                data-ar="أؤمن أن الاستمرارية والفضول والتطبيق العملي هي مفاتيح النجاح في عالم البرمجة وتطوير البرمجيات.">
+
+                I believe that consistency, curiosity, and practical
+                experience are the keys to becoming a successful software engineer.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+
+        <div class="section-title">
+
+            <h2 data-en="My <span>Interests</span>" data-ar="اهتماماتي <span>التقنية</span>">
+                My <span>Interests</span>
+            </h2>
+
+            <p data-en="Technologies and fields I'm exploring"
+               data-ar="مجالات أتعلمها وأطور مهاراتي فيها">
+                Technologies and fields I'm exploring
+            </p>
+
+        </div>
+
+
+        <div class="skills-container">
+
+            <div class="glass-card skill-card">
+
+                <div class="skill-icon">🐍</div>
+
+                <h3>Python</h3>
+
+                <p
+                data-en="Learning programming fundamentals, problem solving, and application development."
+                data-ar="تعلم أساسيات البرمجة وحل المشكلات وتطوير التطبيقات.">
+
+                Learning programming fundamentals and application development.
+
+                </p>
+
+                <span class="tag">Learning</span>
+
+            </div>
+
+
+            <div class="glass-card skill-card">
+
+                <div class="skill-icon">🌐</div>
+
+                <h3>Web Development</h3>
+
+                <p
+                data-en="Exploring modern web technologies and building interactive websites."
+                data-ar="استكشاف تقنيات الويب الحديثة وبناء مواقع إلكترونية تفاعلية.">
+
+                Exploring modern web technologies and building websites.
+
+                </p>
+
+                <span class="tag">Learning</span>
+
+            </div>
+
+
+            <div class="glass-card skill-card">
+
+                <div class="skill-icon">🎮</div>
+
+                <h3>Game Development</h3>
+
+                <p
+                data-en="Exploring game development, creative programming, and interactive experiences."
+                data-ar="استكشاف تطوير الألعاب والبرمجة الإبداعية والتجارب التفاعلية.">
+
+                Exploring game development and interactive experiences.
+
+                </p>
+
+                <span class="tag">Learning</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Goals Section -->
+
+    <section id="goals">
+
+        <div class="section-title">
+
+            <h2 data-en="My <span>Future Goals</span>"
+                data-ar="أهدافي <span>المستقبلية</span>">
+
+                My <span>Future Goals</span>
+
+            </h2>
+
+            <p data-en="Where I want to go"
+               data-ar="ما أسعى إلى تحقيقه">
+                Where I want to go
+            </p>
+
+        </div>
+
+
+        <div class="goals">
+
+            <div class="glass-card">
+
+                <h3>🚀 Software Engineering</h3>
+
+                <p
+                data-en="Become a skilled software engineer capable of designing and building professional applications."
+                data-ar="أن أصبح مهندس برمجيات محترفاً قادراً على تصميم وبناء تطبيقات وبرامج احترافية.">
+
+                Become a skilled software engineer capable of designing
+                and building professional applications.
+
+                </p>
+
+            </div>
+
+
+            <div class="glass-card">
+
+                <h3>🔐 Cybersecurity</h3>
+
+                <p
+                data-en="Develop strong cybersecurity knowledge and understand how to protect digital systems."
+                data-ar="اكتساب معرفة قوية بالأمن السيبراني وفهم كيفية حماية الأنظمة الرقمية.">
+
+                Develop strong cybersecurity knowledge and understand
+                how to protect digital systems.
+
+                </p>
+
+            </div>
+
+
+            <div class="glass-card">
+
+                <h3>🌍 Global Opportunities</h3>
+
+                <p
+                data-en="Work with international teams and contribute to meaningful technology projects."
+                data-ar="العمل مع فرق دولية والمساهمة في مشاريع تقنية ذات قيمة.">
+
+                Work with international teams and contribute
+                to meaningful technology projects.
+
+                </p>
+
+            </div>
+
+
+            <div class="glass-card">
+
+                <h3>📚 Continuous Learning</h3>
+
+                <p
+                data-en="Keep learning new technologies and continuously improve my technical and personal skills."
+                data-ar="الاستمرار في تعلم التقنيات الجديدة وتطوير مهاراتي التقنية والشخصية.">
+
+                Keep learning new technologies and continuously
+                improve my skills.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <div class="contact-box glass-card">
+
+            <div class="section-title">
+
+                <h2 data-en="Let's <span>Connect</span>"
+                    data-ar="لنتواصل <span>معاً</span>">
+
+                    Let's <span>Connect</span>
+
+                </h2>
+
+            </div>
+
+            <p
+            data-en="Interested in technology, programming, or collaboration? Feel free to connect with me."
+            data-ar="إذا كنت مهتماً بالتكنولوجيا أو البرمجة أو التعاون في المشاريع التقنية، يسعدني التواصل معك.">
+
+            Interested in technology, programming, or collaboration?
+            Feel free to connect with me.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Eng. Ali Ibrahim.
+            <span data-en="All Rights Reserved." data-ar="جميع الحقوق محفوظة.">
+                All Rights Reserved.
+            </span>
+        </p>
+
+        <br>
+
+        <p>Designed with 💙 and passion for technology.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        let currentLanguage = "en";
+
+        function toggleLanguage() {
+
+            const elements = document.querySelectorAll("[data-en]");
+
+            const button = document.querySelector(".lang-btn");
+
+            if (currentLanguage === "en") {
+
+                currentLanguage = "ar";
+
+                document.body.classList.add("arabic");
+
+                document.documentElement.lang = "ar";
+
+                document.body.style.direction = "rtl";
+
+                button.textContent = "English";
+
+                elements.forEach(element => {
+
+                    element.innerHTML = element.dataset.ar;
+
+                });
+
+            } else {
+
+                currentLanguage = "en";
+
+                document.body.classList.remove("arabic");
+
+                document.documentElement.lang = "en";
+
+                document.body.style.direction = "ltr";
+
+                button.textContent = "العربية";
+
+                elements.forEach(element => {
+
+                    element.innerHTML = element.dataset.en;
+
+                });
+
+            }
+
+        }
+
+    </script>
+
 </body>
 </html>
